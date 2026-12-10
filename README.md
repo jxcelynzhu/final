@@ -21,7 +21,7 @@ Link to recorded demo: https://drive.google.com/file/d/1E2aVFQi_xq66sgCYPZjnMCpU
 The team seed is 2025937381.
 
 # Runtime
-Total runtime from a clean kernel for Part 1 is: approximately __ seconds.\
+Total runtime from a clean kernel for Part 1 is: approximately 11.01 seconds.\
 Total runtime from a clean kernel for Part 2 is: approximately __ seconds.
 
 
