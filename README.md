@@ -30,7 +30,7 @@ The team seed is 2025937381.
 
 # Runtime
 Total runtime from a clean kernel for Part 1 is: approximately 11.04 seconds.\
-Total runtime from a clean kernel for Part 2 is: approximately 5.33 seconds.\
+Total runtime from a clean kernel for Part 2 is: approximately 5.33 seconds.
 
 
 
