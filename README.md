@@ -2,12 +2,12 @@
 Part 1:
 Lynn Latt Htun:  Step 3\
 Jocelyn Zhu:     Step 1, 2, Bonus C \
-Min Pyae Thway:  Step 4, 5, Bonus A\
+Min Pyae Thway:  Step 4, 5, Bonus A
 
 Part 2:
 Lynn Latt Htun:  Monte Carlo\
 Jocelyn Zhu:     Gaussian distributions & ROC\
-Min Pyae Thway:  PPV & Prevalence\
+Min Pyae Thway:  PPV & Prevalence
 
 # Files
 part1.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 1
