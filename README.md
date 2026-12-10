@@ -1,18 +1,18 @@
 # Team Members and Contributions
 Part 1:\
-Lynn Latt Htun:  Step 4, 5\
 Jocelyn Zhu:     Step 1, 2, Bonus C \
 Min Pyae Thway:  Step 3, Bonus A
+Lynn Latt Htun:  Step 4, 5\
 
 Part 2:\
-Lynn Latt Htun:  PPV & Prevalence\
 Jocelyn Zhu:     Gaussian distributions & ROC\
+Lynn Latt Htun:  PPV & Prevalence\
 Min Pyae Thway:  Monte Carlo
 
 # Files
 part1.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 1\
 part2.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 2\
-finalliblib.py contains the required reusable functions used by the notebooks\
+finallib.py contains the required reusable functions used by the notebooks\
 report.pdf contains the written report for Part 2
 
 Link to recorded demo: https://drive.google.com/file/d/1E2aVFQi_xq66sgCYPZjnMCpU7GIxlKBC/view?usp=sharing
@@ -21,7 +21,8 @@ Link to recorded demo: https://drive.google.com/file/d/1E2aVFQi_xq66sgCYPZjnMCpU
 The team seed is 2025937381.
 
 # Runtime
-Total runtime from a clean kernel for Part 1 is: approximately 11.01 seconds.\
-Total runtime from a clean kernel for Part 2 is: approximately __ seconds.
+Total runtime from a clean kernel for Part 1 is: approximately 11.04 seconds.\
+Total runtime from a clean kernel for Part 2 is: approximately 5.33 seconds.\
+
 
 
