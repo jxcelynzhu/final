@@ -11,8 +11,8 @@ Min Pyae Thway:  Monte Carlo\
 
 Report Sections:\
 Jocelyn Zhu:     Abstract, Problem, Mathmetical Derivation\
-Lynn Latt Htun:  Positive Predictive Value and Prevalence Analysis, Part I Calibration\
-Min Pyae Thway:  Methodology and Simulation Results\
+Lynn Latt Htun:  Positive Predictive Value and Prevalence Analysis, Part I Calibration, Discussion, Limitation, Conclusion\
+Min Pyae Thway:  Methodology and Simulation Results
 
 # Part II Track
 The track we chose for Part II was Track A5 (Build your own application: Medical screening). 
