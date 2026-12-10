@@ -1,13 +1,13 @@
 # Team Members and Contributions
 Part 1:
-Lynn Latt Htun:  Step 3\
+Lynn Latt Htun:  Step 4, 5\
 Jocelyn Zhu:     Step 1, 2, Bonus C \
-Min Pyae Thway:  Step 4, 5, Bonus A
+Min Pyae Thway:  Step 3, Bonus A
 
 Part 2:
-Lynn Latt Htun:  Monte Carlo\
+Lynn Latt Htun:  PPV & Prevalence\
 Jocelyn Zhu:     Gaussian distributions & ROC\
-Min Pyae Thway:  PPV & Prevalence
+Min Pyae Thway:  Monte Carlo
 
 # Files
 part1.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 1
