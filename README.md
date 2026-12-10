@@ -10,16 +10,18 @@ Jocelyn Zhu:     Gaussian distributions & ROC\
 Min Pyae Thway:  Monte Carlo
 
 # Files
-part1.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 1
-part2.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 2
-finalliblib.py contains the required reusable functions used by the notebooks
+part1.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 1\
+part2.ipynb contains the complete analysis, simulations, figures, and interpretations for Part 2\
+finalliblib.py contains the required reusable functions used by the notebooks\
 report.pdf contains the written report for Part 2
+
+Link to recorded demo: https://drive.google.com/file/d/1E2aVFQi_xq66sgCYPZjnMCpU7GIxlKBC/view?usp=sharing
 
 # Seed
 The team seed is 2025937381.
 
 # Runtime
-Total runtime from a clean kernel for Part 1 is: approximately __ seconds.
+Total runtime from a clean kernel for Part 1 is: approximately __ seconds.\
 Total runtime from a clean kernel for Part 2 is: approximately __ seconds.
 
 
